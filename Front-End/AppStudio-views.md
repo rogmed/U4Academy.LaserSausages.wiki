@@ -5,9 +5,7 @@ We are using AppStudio for the front end. Specifically the tornado instance in t
 Link: https://u4nextsandbox2-studio.unit4rd.com/
 
 Credentials:
-- User: sysen@unit4rd.com
-- Pass: Agresso1
-- Organization: tornado
+
 
 # Views
 ## Main menu
