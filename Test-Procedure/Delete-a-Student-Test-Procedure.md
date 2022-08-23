@@ -1,9 +1,9 @@
 Open your browser on the following link (https://u4nextsandbox2-renderer.unit4rd.com/LaserSausages).
 
 The Login credentials are: 
-- User: sysen@unit4rd.com
-- Organization: tornado
-- Password: Agresso1
+- User: EDITED
+- Organization: EDITED
+- Password: EDITED
 
 Once logged in, the browser screen should look like this:
 
